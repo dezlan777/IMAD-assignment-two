@@ -25,7 +25,7 @@ class ScoreActivity : AppCompatActivity() {
 
         txtMessage.text = when {
             score == totalQuestions -> "Outstanding! You're a RealityCheck expert."
-            score >= 3 -> "Great job! You can spot most myths."
+            score >= 3 -> "Great job! You spotted most myths."
             else -> "Keep learning! Not everything online is true."
         }
 
